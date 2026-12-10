@@ -1,0 +1,31 @@
+{
+  "profile_hash": "d896d0b6a6587f3afc7ee02c373992ddb76f884829ad39b5f46d7061561f0123",
+  "source": "hardware",
+  "unit_label": "RI100-51-A",
+  "time": "2026-12-04T17:00:38.867641+08:00",
+  "serial_number": 0,
+  "down_counts": 1086,
+  "stationary_sdo": [
+    {
+      "time": "2026-12-04T17:00:38.069892+08:00",
+      "counts": 1086,
+      "statusword": 561,
+      "motor_velocity_raw": 0,
+      "serial_number": 0
+    },
+    {
+      "time": "2026-12-04T17:00:38.465301+08:00",
+      "counts": 1086,
+      "statusword": 561,
+      "motor_velocity_raw": 0,
+      "serial_number": 0
+    },
+    {
+      "time": "2026-12-04T17:00:38.867641+08:00",
+      "counts": 1086,
+      "statusword": 561,
+      "motor_velocity_raw": 0,
+      "serial_number": 0
+    }
+  ]
+}

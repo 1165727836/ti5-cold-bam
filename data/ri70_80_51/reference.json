@@ -1,0 +1,39 @@
+{
+  "profile_hash": "a4ba0351560dcaab75648bd96d76482c1b0c9d611e0b97f2217b5939dc56cb2e",
+  "source": "hardware",
+  "unit_label": "CRA-XB7080-2E-2FC120073",
+  "time": "2026-12-08T08:40:03.553621+00:00",
+  "serial_number": 0,
+  "down_counts": -4702,
+  "stationary_pdo": {
+    "samples": 126,
+    "min_counts": -4702,
+    "max_counts": -4702,
+    "first": {
+      "tx_ns": 356219163975493,
+      "rx_ns": 356219164184587,
+      "dc_ns": 850034403004540440,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": -4702,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    },
+    "last": {
+      "tx_ns": 356219665407303,
+      "rx_ns": 356219665625676,
+      "dc_ns": 850034403505987680,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": -4702,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    }
+  }
+}

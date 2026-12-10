@@ -1,0 +1,5 @@
+* text=auto
+data/** -text
+results/** -text
+motor_lab/bam_ethercat_lab/*.json -text
+*.py text eol=lf

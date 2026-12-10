@@ -1,0 +1,180 @@
+{
+  "status": "complete",
+  "source": "hardware",
+  "started_utc": "2026-12-09T06:03:47.958560+00:00",
+  "stage": "active",
+  "trial": {
+    "name": "up_and_down",
+    "sign": -1,
+    "repeat": 2,
+    "amplitude": 1.5707963267948966,
+    "amplitude_scale": 1.0,
+    "time_scale": 1.0,
+    "trial_id": 9,
+    "speed_budget_rad_s": 1.6,
+    "role": "validation",
+    "duration_s": 15.0,
+    "release_observation_s": 0.0,
+    "peak_q_rad": 1.5707963267948966,
+    "peak_v_rad_s": 0.7853981633974483
+  },
+  "payload_kg": 1,
+  "profile": {
+    "profile": "ri60-70-51-cold-active-v2",
+    "interface": "enp1s0",
+    "device": {
+      "device_name": "CRA-RI60-70-PRO",
+      "hardware_version": "C1 undefined",
+      "firmware_version": "1.9.3.1",
+      "vendor_id": 5382695,
+      "product_code": 37459,
+      "revision_number": 65541,
+      "gear_ratio": 51,
+      "position_feedback_mode": 0
+    },
+    "reference_feedback": "disabled_pdo",
+    "unit_label": "CRA-XB6070-2E-2FA160106",
+    "output_counts_per_rev": 262144,
+    "current_scale_mA": 20861,
+    "motor_Kt_Nm_A": 0.058,
+    "fixture": "Dedicated 50 cm arm mounted on RI60-70",
+    "arm_length_m": 0.5,
+    "arm_kg": null,
+    "arm_mass_status": "unknown_to_identify",
+    "arm_com_estimate_m": null,
+    "payload_radius_m": null,
+    "payloads_kg": [
+      0,
+      1.75,
+      1
+    ],
+    "initial_payload_kg": 0,
+    "cycle_ms": 4,
+    "max_cycle_gap_ms": 8,
+    "max_watchdog_ms": 100,
+    "start_tolerance_rad": 0.1,
+    "stationary_drift_rad": 0.003,
+    "settle_error_rad": 0.04,
+    "settle_velocity_rad_s": 0.015,
+    "settle_time_s": 0.5,
+    "settle_timeout_s": 8.0,
+    "jog": {
+      "amplitude_deg": 1,
+      "leg_s": 1.25,
+      "drive_speed_rad_s": 0.04,
+      "speed_limit_rad_s": 0.15,
+      "travel_rad": 0.06,
+      "tracking_rad": 0.7,
+      "current_a": 2.0
+    },
+    "probe": {
+      "amplitude_deg": 100.8,
+      "speeds_rad_s": [
+        0.6,
+        1.2,
+        1.6,
+        2.0,
+        2.3
+      ],
+      "drive_speed_rad_s": 2.45,
+      "speed_limit_rad_s": 2.65,
+      "travel_rad": 2.2,
+      "tracking_rad": 0.7,
+      "current_a": 6.7,
+      "min_speed_ratio": 0.9,
+      "max_speed_ratio": 1.1,
+      "max_current_fraction": 0.9
+    },
+    "active": {
+      "amplitude_scale": 1.0,
+      "trajectory_speed_rad_s": 1.2,
+      "formal_speed_budget_rad_s": 1.6,
+      "drive_speed_rad_s": 2.45,
+      "speed_limit_rad_s": 2.65,
+      "travel_rad": 2.2,
+      "tracking_rad": 0.7,
+      "current_a": 6.7
+    }
+  },
+  "profile_hash": "2d849c10d88e2d2623d588afe6f3096033365528cbeea2df918f2166c88cd325",
+  "reference": {
+    "profile_hash": "44323cdc46b3cf3617638938c55bb7650f425c09732a254df56ba6eabe96f51a",
+    "source": "hardware",
+    "unit_label": "CRA-XB6070-2E-2FA160106",
+    "time": "2026-12-09T04:59:47.520483+00:00",
+    "serial_number": 0,
+    "down_counts": 2614,
+    "stationary_pdo": {
+      "samples": 126,
+      "min_counts": 2614,
+      "max_counts": 2614,
+      "first": {
+        "tx_ns": 429403133884653,
+        "rx_ns": 429403134163459,
+        "dc_ns": 850107586974474320,
+        "wkc": 3,
+        "statusword": 561,
+        "mode": 0,
+        "position_raw": 2614,
+        "motor_velocity_raw": 0,
+        "torque_permille": 0,
+        "current_permille": 0,
+        "current_A": 0.0
+      },
+      "last": {
+        "tx_ns": 429403633374986,
+        "rx_ns": 429403633562916,
+        "dc_ns": 850107587473967200,
+        "wkc": 3,
+        "statusword": 561,
+        "mode": 0,
+        "position_raw": 2614,
+        "motor_velocity_raw": 0,
+        "torque_permille": 0,
+        "current_permille": 0,
+        "current_A": 0.0
+      }
+    }
+  },
+  "reference_hash": "f3226d694670124177834f0af9114d01fafa34c52af384d08161374c85af1af3",
+  "protocol": "csp_disable_release_v1",
+  "passive_release": "not_scheduled",
+  "alignment_window_rad": 0.1,
+  "drive": {
+    "current_scale_mA": 20861,
+    "initial_counts": 2619,
+    "serial_number": 0,
+    "bus_voltage_V": 47,
+    "motor_Kt_Nm_A": 0.057999998331069946,
+    "limits": {
+      "0x6080": {
+        "original": 1200,
+        "applied": 818
+      },
+      "0x60e0": {
+        "original": 750,
+        "applied": 321
+      },
+      "0x60e1": {
+        "original": 750,
+        "applied": 321
+      }
+    },
+    "expected_wkc": 3,
+    "watchdog_ms": 100.0
+  },
+  "quality": {
+    "initial_offset_rad": -2.3968449810713143e-05,
+    "position_range_rad": [
+      -1.5483858262218797,
+      0.0
+    ],
+    "current_range_A": [
+      -4.255644,
+      0.0
+    ],
+    "max_tracking_error_rad": 0.25292956872869865
+  },
+  "cleanup": "restored",
+  "ended_utc": "2026-12-09T06:04:06.590558+00:00"
+}

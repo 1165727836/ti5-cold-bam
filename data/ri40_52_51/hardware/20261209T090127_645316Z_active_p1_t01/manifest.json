@@ -1,0 +1,195 @@
+{
+  "status": "complete",
+  "source": "hardware",
+  "started_utc": "2026-12-09T09:01:27.645316+00:00",
+  "stage": "active",
+  "trial": {
+    "name": "up_and_down",
+    "sign": 1,
+    "repeat": 1,
+    "amplitude": 0.8639379797371932,
+    "amplitude_scale": 0.55,
+    "time_scale": 1.0,
+    "trial_id": 1,
+    "speed_budget_rad_s": 1.6,
+    "role": "fit",
+    "duration_s": 15.0,
+    "release_observation_s": 0.0,
+    "peak_q_rad": 0.8639379797371932,
+    "peak_v_rad_s": 0.4319689898685966
+  },
+  "payload_kg": 1,
+  "profile": {
+    "profile": "ri40-52-51-cold-active-v2",
+    "interface": "enp1s0",
+    "device": {
+      "device_name": "CRA-RI40-52-PRO",
+      "hardware_version": "C1 V9.0",
+      "firmware_version": "1.9.3.1",
+      "vendor_id": 5382695,
+      "product_code": 37459,
+      "revision_number": 65541,
+      "gear_ratio": 51,
+      "position_feedback_mode": 0
+    },
+    "reference_feedback": "disabled_pdo",
+    "unit_label": "CRA-XB4052-2E-2EB010028",
+    "output_counts_per_rev": 262144,
+    "current_scale_mA": 4784,
+    "motor_Kt_Nm_A": 0.03,
+    "fixture": "Dedicated 30 cm arm on RI40-52, plates at tip",
+    "arm_length_m": 0.3,
+    "payload_radius_m": 0.3,
+    "payload_radius_status": "approximate_from_operator",
+    "arm_kg": null,
+    "arm_mass_status": "unknown_to_identify",
+    "arm_com_estimate_m": null,
+    "synthetic_arm_first_moment_kg_m": 0.075,
+    "payloads_kg": [
+      0,
+      1,
+      1.25
+    ],
+    "initial_payload_kg": 0,
+    "cycle_ms": 4,
+    "max_cycle_gap_ms": 8,
+    "max_watchdog_ms": 100,
+    "start_tolerance_rad": 0.1,
+    "stationary_drift_rad": 0.003,
+    "settle_error_rad": 0.04,
+    "settle_velocity_rad_s": 0.015,
+    "settle_time_s": 0.5,
+    "settle_timeout_s": 8.0,
+    "jog": {
+      "amplitude_deg": 1,
+      "leg_s": 1.25,
+      "drive_speed_rad_s": 0.04,
+      "speed_limit_rad_s": 0.15,
+      "travel_rad": 0.06,
+      "tracking_rad": 0.7,
+      "current_a": 2.0
+    },
+    "probe": {
+      "amplitude_deg": 100.8,
+      "speeds_rad_s": [
+        0.6,
+        1.2,
+        1.6,
+        2.0,
+        2.3
+      ],
+      "drive_speed_rad_s": 2.45,
+      "speed_limit_rad_s": 2.65,
+      "travel_rad": 2.2,
+      "tracking_rad": 0.7,
+      "current_a": 3.0,
+      "min_speed_ratio": 0.9,
+      "max_speed_ratio": 1.1,
+      "max_current_fraction": 0.9
+    },
+    "active": {
+      "unloaded_release_angle_deg": 50,
+      "amplitude_scale": 1.0,
+      "amplitude_factors_by_payload_kg": {
+        "1": {
+          "up_and_down": 0.55,
+          "sin_sin": 0.49,
+          "sin_time_square": 0.75
+        },
+        "1.25": {
+          "up_and_down": 0.55,
+          "sin_sin": 0.49,
+          "sin_time_square": 0.75
+        }
+      },
+      "trajectory_speed_rad_s": 1.2,
+      "formal_speed_budget_rad_s": 1.6,
+      "drive_speed_rad_s": 2.45,
+      "speed_limit_rad_s": 2.65,
+      "travel_rad": 2.2,
+      "tracking_rad": 0.7,
+      "current_a": 3.0
+    }
+  },
+  "profile_hash": "6bbbccc8259eeab92c47cff3422aa202aabcc86ca0085faf39bb6024af1fbf56",
+  "reference": {
+    "profile_hash": "3834611e50645305168e94f8f2de40e78e3a95b4bbc6ad00bf23b4bfe3377ca9",
+    "source": "hardware",
+    "unit_label": "CRA-XB4052-2E-2EB010028",
+    "time": "2026-12-09T07:47:16.176504+00:00",
+    "serial_number": 0,
+    "down_counts": -19571,
+    "stationary_pdo": {
+      "samples": 126,
+      "min_counts": -19571,
+      "max_counts": -19571,
+      "first": {
+        "tx_ns": 439451784758786,
+        "rx_ns": 439451784933563,
+        "dc_ns": 850117635625321600,
+        "wkc": 3,
+        "statusword": 561,
+        "mode": 0,
+        "position_raw": -19571,
+        "motor_velocity_raw": 0,
+        "torque_permille": 0,
+        "current_permille": 0,
+        "current_A": 0.0
+      },
+      "last": {
+        "tx_ns": 439452285432384,
+        "rx_ns": 439452285627140,
+        "dc_ns": 850117636126010320,
+        "wkc": 3,
+        "statusword": 561,
+        "mode": 0,
+        "position_raw": -19571,
+        "motor_velocity_raw": 0,
+        "torque_permille": 0,
+        "current_permille": 0,
+        "current_A": 0.0
+      }
+    }
+  },
+  "reference_hash": "e051df500b6afe5f164b5bb51d14073a122f2d2a17ef2b4227a4233841a85d0b",
+  "protocol": "csp_disable_release_v1",
+  "passive_release": "not_scheduled",
+  "alignment_window_rad": 0.1,
+  "drive": {
+    "current_scale_mA": 4784,
+    "initial_counts": -19594,
+    "serial_number": 0,
+    "bus_voltage_V": 47,
+    "motor_Kt_Nm_A": 0.029999999329447746,
+    "limits": {
+      "0x6080": {
+        "original": 1200,
+        "applied": 818
+      },
+      "0x60e0": {
+        "original": 750,
+        "applied": 627
+      },
+      "0x60e1": {
+        "original": 750,
+        "applied": 627
+      }
+    },
+    "expected_wkc": 3,
+    "watchdog_ms": 100.0
+  },
+  "quality": {
+    "initial_offset_rad": -0.03405916718102338,
+    "position_range_rad": [
+      -0.0003595267471606971,
+      0.8476921644554918
+    ],
+    "current_range_A": [
+      0.090896,
+      2.473328
+    ],
+    "max_tracking_error_rad": 0.1384326685199634
+  },
+  "cleanup": "restored",
+  "ended_utc": "2026-12-09T09:01:47.497618+00:00"
+}

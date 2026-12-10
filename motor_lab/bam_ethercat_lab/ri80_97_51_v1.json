@@ -1,0 +1,18 @@
+{
+  "profile": "ri80-97-51-cold-active-v1",
+  "interface": "enp1s0",
+  "device": {"device_name":"CRA-RI80-97-PRO","hardware_version":"C1 undefined","firmware_version":"1.9.3.1","vendor_id":5382695,"product_code":37459,"revision_number":65541,"gear_ratio":51,"position_feedback_mode":0},
+  "reference_feedback":"disabled_pdo",
+  "unit_label":"CRA-XB8097-2E-2EI110067",
+  "output_counts_per_rev":262144,
+  "current_scale_mA":32227, "motor_Kt_Nm_A":0.086,
+  "fixture":"Dedicated 50 cm arm mounted on RI80-97", "arm_length_m":0.50,
+  "arm_kg":null, "arm_mass_status":"unknown_to_identify", "arm_com_estimate_m":null, "payload_radius_m":null,
+  "payloads_kg":[0,3,6], "initial_payload_kg":0,
+  "cycle_ms":4, "max_cycle_gap_ms":8, "max_watchdog_ms":100,
+  "start_tolerance_rad":0.10, "stationary_drift_rad":0.003,
+  "settle_error_rad":0.04, "settle_velocity_rad_s":0.015, "settle_time_s":0.5, "settle_timeout_s":8.0,
+  "jog":{"amplitude_deg":1,"leg_s":1.25,"drive_speed_rad_s":0.04,"speed_limit_rad_s":0.055,"travel_rad":0.060,"tracking_rad":0.70,"current_a":2.0},
+  "probe":{"amplitude_deg":100.8,"speeds_rad_s":[0.6,1.2,1.6,2.0,2.3],"drive_speed_rad_s":2.45,"speed_limit_rad_s":2.65,"travel_rad":2.2,"tracking_rad":0.70,"current_a":8.4,"min_speed_ratio":0.90,"max_speed_ratio":1.10,"max_current_fraction":0.9},
+  "active":{"amplitude_scale":1.0,"trajectory_speed_rad_s":1.2,"formal_speed_budget_rad_s":1.6,"drive_speed_rad_s":2.45,"speed_limit_rad_s":2.65,"travel_rad":2.2,"tracking_rad":0.70,"current_a":8.4}
+}

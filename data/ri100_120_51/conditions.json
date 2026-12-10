@@ -1,0 +1,48 @@
+{
+  "nameplate": {
+    "铭牌型号": "CRA-RI100-120-PRO-2-51-2E-EC",
+    "铭牌序列号": "CRA-XB100120-2E-2EH010027",
+    "选型表系列": "PRO-S",
+    "减速比": 51,
+    "编码器": "双编码器",
+    "测试接口": "EtherCAT",
+    "模组外径_mm": 120,
+    "启停峰值扭矩_Nm": 267,
+    "机器人场景平均负载转矩容许最大值_Nm": 133,
+    "工业场景额定转矩_2000rpm除以减速比_Nm": 94,
+    "带二分之一额定扭矩时额定转速_rpm": 44,
+    "长度_mm": 103.5,
+    "模组重量_kg": 2.51,
+    "通孔_mm": 32
+  },
+  "fixture": {
+    "payload_center_radius_m": 0.5,
+    "radius_definition": "输出轴中心至配重片中心",
+    "radius_source": "现场装配说明，约值（RI100-120 同时有 0.50 m 台架记录）",
+    "arm_total_length_m": null,
+    "arm_total_length_note": "实物总长略大于中心距离，具体值未记录",
+    "bare_arm_with_fasteners_mass_kg": 6.1,
+    "bare_arm_mass_source": "现场估计",
+    "bare_arm_com_radius_initial_estimate_m": 0.25,
+    "bare_arm_com_source": "台架初估"
+  },
+  "payloads_kg": [
+    0,
+    3,
+    6
+  ],
+  "nominal_cycle_ms": 4,
+  "hardware_version": "C1 V11.0",
+  "firmware_version": "1.9.3.1",
+  "motor_Kt_register_Nm_per_A": 0.104,
+  "current_scale_mA": 62943,
+  "bus_voltage_before_trials_V": 47,
+  "external_bus_capacitor_note": "0、3 kg 档全部，以及 6 kg 第 1–2 条使用直流稳压电源，未外接母线电容。6 kg 第 3–16 条已外接电容。 现场确认自 RI100-120 加装后持续使用。该电容铭牌为 JCCON 22,000 µF / 63 V。",
+  "downward_reference_counts": 1086,
+  "output_encoder_counts_per_revolution": 262144,
+  "time_range_Asia_Shanghai": "2026-12-07 13:26:16 至 2026-12-07 15:05:49",
+  "temperature_channel": null,
+  "profiles_used": [
+    "ri100-120-51-cold-active-v3"
+  ]
+}

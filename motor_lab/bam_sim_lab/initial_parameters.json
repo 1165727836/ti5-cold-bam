@@ -1,0 +1,40 @@
+{
+  "status": "UNFITTED: ideal baseline with zero friction and zero drive inertia; not an estimate of real motor behavior",
+  "parameters": {
+    "arm_mass_kg": 6.3,
+    "arm_com_radius_m": 0.25,
+    "arm_pivot_inertia_kg_m2": 0.525,
+    "drive_reflected_inertia_kg_m2": 0.0,
+    "payload_radius_m": 0.5,
+    "payload_centroid_inertia_per_kg_m2": 0.0041624999999999995,
+    "gravity_zero_offset_rad": 0.0,
+    "coulomb_friction_Nm": 0.0,
+    "viscous_friction_Nm_s_rad": 0.0,
+    "current_to_torque_Nm_A": 17.675,
+    "current_offset_A": 0.0,
+    "gravity_m_s2": 9.81,
+    "timestep_s": 0.001
+  },
+  "assumptions": [
+    "Photo shows a tapered plate with a wide mounting region, not a uniform rod. Arm COM0.25m is an operator estimate; inertia0.525=6.3*0.5^2/3 is only a temporary construction seed, not a measured or fitted value.",
+    "Payload discs modeled as uniform annuli, outer radius0.09m, inner radius0.015m. Axis moment per kg=(0.09^2+0.015^2)/2=0.0041625 m^2. This is a geometric estimate, not a measured inertia.",
+    "Payload axial stacking does not by itself add m*axial_offset^2 to inertia around that same axis; perpendicular radial distances determine the parallel-axis term.",
+    "User confirmed end shaft and locking hardware already included in arm6.3kg; do not add their mass again.",
+    "Arm and reflected drive inertias enter only as their sum in this rigid single-axis model. Do not fit both independently without an additional measurement or prior.",
+    "Zero friction and zero reflected drive inertia deliberately define an ideal baseline. Free oscillation of these models is not a prediction matching the real releases.",
+    "Visual dimensions are schematic. Explicit mass, COM and inertia determine physics; geom-derived inertia is disabled. Orthogonal locked-axis inertias are mathematical completions, not identified properties for a free 3D body.",
+    "Motor stator and support are fixed; their mass is not added to moving inertia. No contact or joint travel limit in offline pendulum dynamics.",
+    "Coulomb friction is MuJoCo joint frictionloss, viscous friction is joint damping; do not add duplicate external friction. These can be replaced later for Stribeck etc.",
+    "gravity_zero_offset_rad satisfies physical angle=q_relative+offset. Positive ctrl accelerates positive q. Transmission gear=1 because input is already joint-side torque.",
+    "Measured-current replay and native-position-controller replay remain to implement; an ideal MuJoCo position servo would not reproduce the measured native controller by default."
+  ],
+  "sources": [
+    "https://mujoco.readthedocs.io/en/4.0.0/XMLreference.html"
+  ],
+  "measured_geometry": {
+    "payload_outer_diameter_m_approx": 0.18,
+    "payload_bore_diameter_m_approx": 0.03,
+    "end_shaft_and_fasteners_included_in_arm_6_3kg": true,
+    "source": "User confirmation 2026-11-11; dimensions approximate; assume uniform annular discs coaxial with motor"
+  }
+}

@@ -1,0 +1,28 @@
+<mujoco model="ti5_pendulum_payload_0kg">
+  <compiler angle="radian" inertiafromgeom="false"/>
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast">
+    <flag contact="disable"/>
+  </option>
+  <visual>
+    <headlight ambient="0.4 0.4 0.4" diffuse="0.7 0.7 0.7" specular="0.15 0.15 0.15"/>
+    <rgba haze="0.86 0.90 0.95 1"/>
+  </visual>
+  <default><geom contype="0" conaffinity="0" density="0"/></default>
+  <asset>
+    <texture name="bright_background" type="skybox" builtin="gradient" rgb1="0.92 0.95 0.98" rgb2="0.72 0.79 0.88" width="256" height="1536"/>
+    <mesh name="schematic_plate" vertex="-0.09 -0.008 0.03 0.09 -0.008 0.03 0.035 -0.008 -0.2 -0.035 -0.008 -0.2 -0.09 0.008 0.03 0.09 0.008 0.03 0.035 0.008 -0.2 -0.035 0.008 -0.2"/>
+  </asset>
+  <worldbody>
+    <light pos="1 -2 3" ambient="0.12 0.12 0.12" diffuse="0.7 0.7 0.7" specular="0.2 0.2 0.2"/>
+    <geom name="fixed_motor_visual" type="cylinder" pos="0 0.10 0.8" quat="0.7071067811865476 0.7071067811865476 0 0" size="0.105 0.08" rgba="0.6 0.62 0.65 1"/>
+    <body name="moving_assembly" pos="0 0 0.8" quat="0.99995473516556277 0 -0.0095146003578280378 0">
+      <joint name="output_joint" type="hinge" axis="0 1 0" limited="false"
+             armature="0.0" damping="0.8398148912386179" frictionloss="1.0133572309898669"/>
+      <inertial pos="0 0 -0.050565507253421536" mass="1.9776326874132846" diaginertia="0.0050565507253421535 0.0050565507253421535 0.001"/>
+      <geom name="arm_visual" type="mesh" mesh="schematic_plate" rgba="0.12 0.14 0.16 1"/>
+      
+      <site name="arm_tip" pos="0 0 -0.2" size="0.008"/>
+    </body>
+  </worldbody>
+  <actuator><motor name="output_torque" joint="output_joint" gear="1" ctrllimited="false" forcelimited="false"/></actuator>
+</mujoco>

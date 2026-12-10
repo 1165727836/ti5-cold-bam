@@ -1,0 +1,39 @@
+{
+  "profile_hash": "3834611e50645305168e94f8f2de40e78e3a95b4bbc6ad00bf23b4bfe3377ca9",
+  "source": "hardware",
+  "unit_label": "CRA-XB4052-2E-2EB010028",
+  "time": "2026-12-09T07:47:16.176504+00:00",
+  "serial_number": 0,
+  "down_counts": -19571,
+  "stationary_pdo": {
+    "samples": 126,
+    "min_counts": -19571,
+    "max_counts": -19571,
+    "first": {
+      "tx_ns": 439451784758786,
+      "rx_ns": 439451784933563,
+      "dc_ns": 850117635625321600,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": -19571,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    },
+    "last": {
+      "tx_ns": 439452285432384,
+      "rx_ns": 439452285627140,
+      "dc_ns": 850117636126010320,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": -19571,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    }
+  }
+}

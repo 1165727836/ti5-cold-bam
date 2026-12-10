@@ -1,0 +1,166 @@
+{
+  "status": "complete",
+  "source": "hardware",
+  "started_utc": "2026-12-07T05:28:56.487430+00:00",
+  "stage": "active",
+  "trial": {
+    "name": "sin_time_square",
+    "sign": -1,
+    "repeat": 1,
+    "amplitude": 1.0,
+    "amplitude_scale": 1.0,
+    "time_scale": 7.348974999999999,
+    "trial_id": 6,
+    "speed_budget_rad_s": 1.6,
+    "role": "fit",
+    "duration_s": 53.093849999999996,
+    "release_observation_s": 0.0,
+    "peak_q_rad": 1.1404244303758415,
+    "peak_v_rad_s": 1.5999949957337367
+  },
+  "payload_kg": 0,
+  "profile": {
+    "profile": "ri100-120-51-cold-active-v3",
+    "interface": "enp1s0",
+    "device": {
+      "device_name": "CRA-RI100-120-PRO",
+      "hardware_version": "C1 V11.0",
+      "firmware_version": "1.9.3.1",
+      "vendor_id": 5382695,
+      "product_code": 37459,
+      "revision_number": 65541,
+      "gear_ratio": 51,
+      "position_feedback_mode": 0
+    },
+    "output_counts_per_rev": 262144,
+    "arm_kg": 6.1,
+    "arm_mass_status": "operator_estimate_to_identify",
+    "fixture": "original arm with replacement bolts",
+    "arm_com_estimate_m": 0.25,
+    "payload_radius_m": 0.5,
+    "payloads_kg": [
+      0,
+      3,
+      6
+    ],
+    "initial_payload_kg": 0,
+    "cycle_ms": 4,
+    "max_cycle_gap_ms": 8,
+    "max_watchdog_ms": 100,
+    "start_tolerance_rad": 0.1,
+    "stationary_drift_rad": 0.003,
+    "settle_error_rad": 0.04,
+    "settle_velocity_rad_s": 0.015,
+    "settle_time_s": 0.5,
+    "settle_timeout_s": 8.0,
+    "jog": {
+      "amplitude_deg": 1,
+      "leg_s": 1.25,
+      "drive_speed_rad_s": 0.04,
+      "speed_limit_rad_s": 0.055,
+      "travel_rad": 0.06,
+      "tracking_rad": 0.7,
+      "current_a": 2.0
+    },
+    "probe": {
+      "amplitude_deg": 100.8,
+      "speeds_rad_s": [
+        0.6,
+        1.2,
+        1.6,
+        2.0,
+        2.3
+      ],
+      "drive_speed_rad_s": 2.45,
+      "speed_limit_rad_s": 2.65,
+      "travel_rad": 2.2,
+      "tracking_rad": 0.7,
+      "current_a": 15.0,
+      "min_speed_ratio": 0.9,
+      "max_speed_ratio": 1.1,
+      "max_current_fraction": 0.9
+    },
+    "active": {
+      "amplitude_scale": 1.0,
+      "trajectory_speed_rad_s": 1.2,
+      "drive_speed_rad_s": 2.45,
+      "speed_limit_rad_s": 2.65,
+      "travel_rad": 2.2,
+      "tracking_rad": 0.7,
+      "current_a": 15.0
+    }
+  },
+  "profile_hash": "6ca0df2ff391cc86eb703edfaf01bb8ed8460b904f68f48155d1accbf6864190",
+  "reference": {
+    "profile_hash": "d896d0b6a6587f3afc7ee02c373992ddb76f884829ad39b5f46d7061561f0123",
+    "source": "hardware",
+    "unit_label": "RI100-51-A",
+    "time": "2026-12-04T17:00:38.867641+08:00",
+    "serial_number": 0,
+    "down_counts": 1086,
+    "stationary_sdo": [
+      {
+        "time": "2026-12-04T17:00:38.069892+08:00",
+        "counts": 1086,
+        "statusword": 561,
+        "motor_velocity_raw": 0,
+        "serial_number": 0
+      },
+      {
+        "time": "2026-12-04T17:00:38.465301+08:00",
+        "counts": 1086,
+        "statusword": 561,
+        "motor_velocity_raw": 0,
+        "serial_number": 0
+      },
+      {
+        "time": "2026-12-04T17:00:38.867641+08:00",
+        "counts": 1086,
+        "statusword": 561,
+        "motor_velocity_raw": 0,
+        "serial_number": 0
+      }
+    ]
+  },
+  "reference_hash": "87408d32bd46106c3578dc2a2965a90e16dcb2be5c324d459701ee0fc3a85bf7",
+  "protocol": "csp_disable_release_v1",
+  "passive_release": "not_scheduled",
+  "alignment_window_rad": 0.1,
+  "drive": {
+    "current_scale_mA": 62943,
+    "initial_counts": 1028,
+    "serial_number": 0,
+    "bus_voltage_V": 47,
+    "motor_Kt_Nm_A": 0.10400000214576721,
+    "limits": {
+      "0x6080": {
+        "original": 1200,
+        "applied": 818
+      },
+      "0x60e0": {
+        "original": 750,
+        "applied": 238
+      },
+      "0x60e1": {
+        "original": 750,
+        "applied": 238
+      }
+    },
+    "expected_wkc": 3,
+    "watchdog_ms": 100.0
+  },
+  "quality": {
+    "initial_offset_rad": -0.0014381069886427885,
+    "position_range_rad": [
+      -0.9916466740186348,
+      0.984695823573528
+    ],
+    "current_range_A": [
+      -3.398922,
+      3.335979
+    ],
+    "max_tracking_error_rad": 0.4981131602091127
+  },
+  "cleanup": "restored",
+  "ended_utc": "2026-12-07T05:29:52.986712+00:00"
+}

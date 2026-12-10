@@ -1,0 +1,48 @@
+{
+  "nameplate": {
+    "铭牌型号": "CRA-RI50-60-PRO-2-51-2E-EC",
+    "铭牌序列号": "CRA-XB5060-2E-2EG180126",
+    "选型表系列": "PRO-S",
+    "减速比": 51,
+    "编码器": "双编码器",
+    "测试接口": "EtherCAT",
+    "模组外径_mm": 60,
+    "启停峰值扭矩_Nm": 23,
+    "机器人场景平均负载转矩容许最大值_Nm": 8.6,
+    "工业场景额定转矩_2000rpm除以减速比_Nm": 6.6,
+    "带二分之一额定扭矩时额定转速_rpm": 75,
+    "长度_mm": 66.5,
+    "模组重量_kg": 0.47,
+    "通孔_mm": 12
+  },
+  "fixture": {
+    "payload_center_radius_m": 0.2,
+    "radius_definition": "输出轴中心至配重片中心",
+    "radius_source": "现场确认，臂端安装，约值",
+    "arm_total_length_m": null,
+    "arm_total_length_note": "实物总长略大于中心距离，具体值未记录",
+    "bare_arm_with_fasteners_mass_kg": null,
+    "bare_arm_mass_source": "未测",
+    "bare_arm_com_radius_initial_estimate_m": null,
+    "bare_arm_com_source": "未测"
+  },
+  "payloads_kg": [
+    0,
+    1,
+    1.75
+  ],
+  "nominal_cycle_ms": 4,
+  "hardware_version": "C1 undefined",
+  "firmware_version": "1.9.3.1",
+  "motor_Kt_register_Nm_per_A": 0.053,
+  "current_scale_mA": 9567,
+  "bus_voltage_before_trials_V": 47,
+  "external_bus_capacitor_note": "本机全部 48 条使用外接母线电容。 现场确认自 RI100-120 加装后持续使用。该电容铭牌为 JCCON 22,000 µF / 63 V。",
+  "downward_reference_counts": 4961,
+  "output_encoder_counts_per_revolution": 262144,
+  "time_range_Asia_Shanghai": "2026-12-09 14:23:41 至 2026-12-09 15:20:55",
+  "temperature_channel": null,
+  "profiles_used": [
+    "ri50-60-51-cold-active-v1"
+  ]
+}

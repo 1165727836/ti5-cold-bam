@@ -1,0 +1,39 @@
+{
+  "profile_hash": "44323cdc46b3cf3617638938c55bb7650f425c09732a254df56ba6eabe96f51a",
+  "source": "hardware",
+  "unit_label": "CRA-XB6070-2E-2FA160106",
+  "time": "2026-12-09T04:59:47.520483+00:00",
+  "serial_number": 0,
+  "down_counts": 2614,
+  "stationary_pdo": {
+    "samples": 126,
+    "min_counts": 2614,
+    "max_counts": 2614,
+    "first": {
+      "tx_ns": 429403133884653,
+      "rx_ns": 429403134163459,
+      "dc_ns": 850107586974474320,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": 2614,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    },
+    "last": {
+      "tx_ns": 429403633374986,
+      "rx_ns": 429403633562916,
+      "dc_ns": 850107587473967200,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": 2614,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    }
+  }
+}

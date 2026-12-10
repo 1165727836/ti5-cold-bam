@@ -1,0 +1,14 @@
+{
+  "profile": "ri100-120-51-cold-active-v3",
+  "interface": "enp1s0",
+  "device": {"device_name":"CRA-RI100-120-PRO","hardware_version":"C1 V11.0","firmware_version":"1.9.3.1","vendor_id":5382695,"product_code":37459,"revision_number":65541,"gear_ratio":51,"position_feedback_mode":0},
+  "output_counts_per_rev":262144,
+  "arm_kg":6.1, "arm_mass_status":"operator_estimate_to_identify", "fixture":"original arm with replacement bolts", "arm_com_estimate_m":0.25, "payload_radius_m":0.5,
+  "payloads_kg":[0,3,6], "initial_payload_kg":0,
+  "cycle_ms":4, "max_cycle_gap_ms":8, "max_watchdog_ms":100,
+  "start_tolerance_rad":0.10, "stationary_drift_rad":0.003,
+  "settle_error_rad":0.04, "settle_velocity_rad_s":0.015, "settle_time_s":0.5, "settle_timeout_s":8.0,
+  "jog":{"amplitude_deg":1,"leg_s":1.25,"drive_speed_rad_s":0.04,"speed_limit_rad_s":0.055,"travel_rad":0.060,"tracking_rad":0.70,"current_a":2.0},
+  "probe":{"amplitude_deg":100.8,"speeds_rad_s":[0.6,1.2,1.6,2.0,2.3],"drive_speed_rad_s":2.45,"speed_limit_rad_s":2.65,"travel_rad":2.2,"tracking_rad":0.70,"current_a":15.0,"min_speed_ratio":0.90,"max_speed_ratio":1.10,"max_current_fraction":0.9},
+  "active":{"amplitude_scale":1.0,"trajectory_speed_rad_s":1.2,"drive_speed_rad_s":2.45,"speed_limit_rad_s":2.65,"travel_rad":2.2,"tracking_rad":0.70,"current_a":15.0}
+}

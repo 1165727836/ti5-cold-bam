@@ -1,0 +1,39 @@
+{
+  "profile_hash": "8b5692acd9799847e240a15bc4c7aed0d620c45f00fdaf2eea11a3a96acd1828",
+  "source": "hardware",
+  "unit_label": "CRA-XB8097-2E-2EI110067",
+  "time": "2026-12-09T02:04:34.064493+00:00",
+  "serial_number": 0,
+  "down_counts": 4923,
+  "stationary_pdo": {
+    "samples": 126,
+    "min_counts": 4923,
+    "max_counts": 4923,
+    "first": {
+      "tx_ns": 418889673639341,
+      "rx_ns": 418889673861693,
+      "dc_ns": 850097073514065760,
+      "wkc": 3,
+      "statusword": 4657,
+      "mode": 8,
+      "position_raw": 4923,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    },
+    "last": {
+      "tx_ns": 418890173586170,
+      "rx_ns": 418890173792176,
+      "dc_ns": 850097074014000320,
+      "wkc": 3,
+      "statusword": 4657,
+      "mode": 8,
+      "position_raw": 4923,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    }
+  }
+}

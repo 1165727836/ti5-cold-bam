@@ -1,0 +1,39 @@
+{
+  "profile_hash": "f0bfe6c7088fd6747e2fe400b89d549a16021b7503c8417cb7c2128321175baa",
+  "source": "hardware",
+  "unit_label": "CRA-XB5060-2E-2EG180126",
+  "time": "2026-12-09T06:23:32.521646+00:00",
+  "serial_number": 0,
+  "down_counts": 4961,
+  "stationary_pdo": {
+    "samples": 126,
+    "min_counts": 4961,
+    "max_counts": 4961,
+    "first": {
+      "tx_ns": 434428130617962,
+      "rx_ns": 434428130844505,
+      "dc_ns": 850112611971203360,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": 4961,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    },
+    "last": {
+      "tx_ns": 434428629417478,
+      "rx_ns": 434428629630274,
+      "dc_ns": 850112612469965120,
+      "wkc": 3,
+      "statusword": 561,
+      "mode": 0,
+      "position_raw": 4961,
+      "motor_velocity_raw": 0,
+      "torque_permille": 0,
+      "current_permille": 0,
+      "current_A": 0.0
+    }
+  }
+}
